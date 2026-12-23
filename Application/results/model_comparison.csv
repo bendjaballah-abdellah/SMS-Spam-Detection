@@ -1,0 +1,9 @@
+model,test,train_sec,accuracy,precision,recall,f1
+Naive Bayes,English,0.0,0.9517,0.9541,0.949,0.9515
+Naive Bayes,Arabic,0.0,0.948,0.959,0.936,0.9474
+Logistic Regression,English,1.8,0.9698,0.9731,0.9663,0.9697
+Logistic Regression,Arabic,1.8,0.96,0.9915,0.928,0.9587
+Linear SVM,English,2.8,0.9713,0.9771,0.9653,0.9712
+Linear SVM,Arabic,2.8,0.948,0.9746,0.92,0.9465
+Random Forest,English,6.3,0.9467,0.9515,0.9413,0.9464
+Random Forest,Arabic,6.3,0.924,0.9732,0.872,0.9198
