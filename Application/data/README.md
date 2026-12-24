@@ -1,1 +1,1 @@
-sha256:d0924fda66f573ef562d44c4784ac40d533212dddb0c911dd3a46d1560d63388
+https://github.com/bendjaballah-abdellah/SMS-Spam-Detection/releases/download/v1.0/English_SMS.csv
